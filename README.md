@@ -60,14 +60,14 @@ You only do steps 2 and 3 once, because Flick isn't notarized yet. Updates insta
 | | |
 |---|---|
 | **🪟 Window snapping with your trackpad**<br>Swipe two fingers on any title bar to get halves, maximize, or send the window to another display. A live preview shows where it'll land. | **✍️ Custom gestures and a pie menu**<br>Draw a shape on the trackpad to launch an app, run a shortcut, or open a radial menu. |
-| <img src="assets/custom-gestures.jpg" alt="Custom gestures"> | <img src="assets/menubar.jpg" alt="Menu bar"> |
-| **📋 Clipboard history (⌘⇧V)**<br>Keeps 200 items: text, images, and files. You can pin and search them. Password-manager items are never recorded. New screenshots go straight to the clipboard. | **🔄 Convert files from Finder**<br>Convert between PNG, JPEG, HEIC, PDF, video, and audio with a right-click. Everything runs locally. |
+| <img src="assets/gestures.jpg" alt="Window snapping"> | <img src="assets/custom-gestures.jpg" alt="Custom gestures"> |
+| **📊 System status at a glance**<br>A tiny CPU and memory gauge in the menu bar. Click it to see storage, battery, temperatures, network, and the apps using the most CPU. | **🔄 Convert files from Finder**<br>Convert between PNG, JPEG, HEIC, PDF, video, and audio with a right-click. Everything runs locally. |
 | <img src="assets/system.jpg" alt="System status"> | <img src="assets/convert.jpg" alt="File conversion"> |
 | **🔋 Battery charge limit**<br>Stop charging at 80% or any level you choose. Low Power Mode can turn on automatically, and Flick tracks battery health over time. | **🤖 AI coding agent alerts** (off by default)<br>Your trackpad buzzes when Claude Code or Codex finishes or needs approval. You can also get a phone notification. |
 | <img src="assets/battery.jpg" alt="Battery"> | <img src="assets/agents.jpg" alt="Agent alerts"> |
 
 There's more:
-- **CPU and memory gauge** in the menu bar.
+- **Clipboard history (⌘⇧V)**: keeps 200 items (text, images, and files) that you can pin and search. Password-manager items are never recorded. New screenshots go straight to the clipboard.
 - **Keep awake**.
 - **Tidy**, which suggests closing idle windows, tabs, and apps when memory gets tight. It always asks first.
 - **Per-app exclusions**.
@@ -97,9 +97,6 @@ Flick is built by one indie developer. Apple's developer program costs $99 a yea
 
 **Is it open source?**
 No. This repo only hosts downloads, release notes, and issues.
-
-**Does it work with external mice or the Magic Trackpad?**
-Window snapping and gestures need a trackpad, either built-in or a Magic Trackpad. The other features work with any input.
 
 ## Feedback
 
