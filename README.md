@@ -21,7 +21,7 @@
 <p align="center">
   <a href="#install">Install</a> ·
   <a href="https://flick-site.yangchanhee11.workers.dev">Website</a> ·
-  <a href="#pricing">Pricing</a> ·
+  <a href="#pricing">Free</a> ·
   <a href="https://github.com/lolpopach/flick-mac/issues">Report a bug</a>
 </p>
 
@@ -78,17 +78,13 @@ There's more:
 - **No account, analytics, ads, or tracking.**
 - Flick only uses the network for:
   - checking for updates, signed with [Sparkle](https://sparkle-project.org)
-  - checking your license key
   - features you turn on yourself, like phone alerts or feedback
 - Clipboard history and settings stay on your Mac, with `0600` file permissions.
 
 ## Pricing
 
-- **30-day free trial** with everything unlocked.
-- After that, **$9.99 lifetime** or **$1.99/month**. One key works on 3 Macs.
-- The menu bar gauge, keep-awake, and menu bar tidy **stay free forever**.
-
-👉 [Buy a license](https://flick-site.yangchanhee11.workers.dev/#pricing)
+- **Free right now**, every feature, no sign-up or card.
+- If you install Flick now, it **stays free on that Mac for life**, updates included, even if Flick becomes paid later.
 
 ## FAQ
 
